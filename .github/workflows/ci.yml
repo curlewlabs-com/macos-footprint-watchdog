@@ -63,7 +63,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: curlewlabs-com/ci-baseline@c9dc5357d7e1b1d74507e0520f295c26312d2c7f # v0.3.17
+      - uses: curlewlabs-com/ci-baseline@ed2f61852f55594ee5ce786dd7306365df82783e # v0.3.18
 
   conclusion:
     # The one check branch protection requires, so adding or renaming a job
